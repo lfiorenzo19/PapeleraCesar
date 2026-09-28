@@ -35,7 +35,7 @@
     { id: "cajas-carton",    cat: "embalaje",     name: "Cajas de cartón",          spec: "Corrugado · varias medidas",            price: null, img: null },
     { id: "papel-burbuja",   cat: "embalaje",     name: "Film de burbujas",         spec: "Rollo · ancho a consultar",             price: null, img: null },
     { id: "papel-madera",    cat: "papel",        name: "Papel madera",             spec: "Bobina o pliego",                        price: null, img: null },
-    { id: "papel-obra",      cat: "papel",        name: "Papel obra / sulfito",     spec: "Bobina para mostrador",                 price: null, img: null },
+    { id: "papel-obra",      cat: "papel",        name: "Papel obra / termico",     spec: "Bobina para mostrador",                 price: null, img: null },
     { id: "vasos",           cat: "descartables", name: "Vasos descartables",       spec: "Plástico · 180 / 220 / 300 cc",         price: null, img: null },
     { id: "bandejas",        cat: "descartables", name: "Bandejas",                 spec: "Telgopor / aluminio · varias medidas",  price: null, img: null },
     { id: "servilletas",     cat: "higiene",      name: "Servilletas",              spec: "Paquete · blancas",                     price: null, img: null },
